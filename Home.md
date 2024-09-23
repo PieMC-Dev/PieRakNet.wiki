@@ -21,21 +21,26 @@ To customize raknet server:
 
 Example server.py:
 
-`from pieraknet.server import Server as RakNetServer`
+from pieraknet.server import Server as RakNetServer
 
-`class BedrockServer:`
-    `def main(self):`
-        `from piebedrock.interface import GameInterface`
-        `server = BedrockServer()`
-        `interface = GameInterface()`
-        `server = RakNetServer()`
-        `server.logger.setLevel("INFO")`
-        `server.game="MCPE"`
-        `server.name="My Minecraft Server"`
-        `server.modt="This is the MODT"`
-        `server.interface = interface`
+```
+class BedrockServer:
+    def main(self):
+        from piebedrock.interface import GameInterface
+        server = BedrockServer()
+        interface = GameInterface()
+        server = RakNetServer()
+        server.logger.setLevel("INFO")
+        server.game="MCPE"
+        server.name="H"
+        server.modt="G"
+        server.interface = interface
 
-        `server.start()`
+        server.start()
+
+if __name__ == '__main__':
+    server = BedrockServer()
+    server.main()```
 
 `if __name__ == '__main__':`
     `server = BedrockServer()`
