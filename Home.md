@@ -2,18 +2,18 @@ Welcome to the PieRakNet wiki!
 
 To create a pieraknet server youll need to create a raknet instance:
 
-`server = BedrockServer()`
+```server = BedrockServer()```
 
 later youll need to attach an interface to handle game packages:
 
-`interface = GameInterface()`
-`server.interface = interface`
+```interface = GameInterface()
+server.interface = interface```
 
 GameInterface.py:
-
-`class GameInterface:`
-    `def on_game_packet(self, packet_body, connection):`
-        `print(f"We just receive a packet {packet_body} from {connection.address}")`
+```
+class GameInterface:
+    def on_game_packet(self, packet_body, connection):
+        print(f"We just receive a packet {packet_body} from {connection.address}")```
 
 then youll need to handle game packages.
 
@@ -41,7 +41,3 @@ class BedrockServer:
 if __name__ == '__main__':
     server = BedrockServer()
     server.main()```
-
-`if __name__ == '__main__':`
-    `server = BedrockServer()`
-    `server.main()`
