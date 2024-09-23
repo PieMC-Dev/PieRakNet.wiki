@@ -13,8 +13,8 @@ GameInterface.py:
 ```
 class GameInterface:
     def on_game_packet(self, packet_body, connection):
-        print(f"We just receive a packet {packet_body} from {connection.address}")```
-
+        print(f"We just receive a packet {packet_body} from {connection.address}")
+```
 then youll need to handle game packages.
 
 To customize raknet server:
@@ -40,4 +40,5 @@ class BedrockServer:
 
 if __name__ == '__main__':
     server = BedrockServer()
-    server.main()```
+    server.main()
+```
