@@ -6,8 +6,10 @@ To create a pieraknet server youll need to create a raknet instance:
 
 later youll need to attach an interface to handle game packages:
 
-```interface = GameInterface()
-server.interface = interface```
+```
+interface = GameInterface()
+server.interface = interface
+```
 
 GameInterface.py:
 ```
